@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-27T13:02:04.766498+00:00",
+ "fetched_at": "2026-11-28T13:01:38.973975+00:00",
  "teams": {
   "Algeria": {
    "as_of": "Algeria at Switzerland",
@@ -103,7 +103,7 @@
      "starter": true
     },
     {
-     "age": 23,
+     "age": 24,
      "name": "Farès Chaïbi",
      "num": "10",
      "pos": "M",
@@ -554,7 +554,7 @@
      "starter": false
     },
     {
-     "age": 25,
+     "age": 26,
      "name": "Tete Yengi",
      "num": "26",
      "pos": "F",
@@ -1108,7 +1108,7 @@
      "starter": false
     },
     {
-     "age": 27,
+     "age": 28,
      "name": "Jovo Lukic",
      "num": "25",
      "pos": "F",
@@ -5470,7 +5470,7 @@
      "starter": true
     },
     {
-     "age": 31,
+     "age": 32,
      "name": "Francis de Vries",
      "num": "3",
      "pos": "D",
@@ -5657,7 +5657,7 @@
      "starter": true
     },
     {
-     "age": 26,
+     "age": 27,
      "name": "Leo Østigard",
      "num": "4",
      "pos": "D",
@@ -5921,7 +5921,7 @@
      "starter": true
     },
     {
-     "age": 27,
+     "age": 28,
      "name": "Adalberto Carrasquilla",
      "num": "8",
      "pos": "M",
@@ -6952,13 +6952,6 @@
      "starter": true
     },
     {
-     "age": 21,
-     "name": "Mamadou Sarr",
-     "num": "2",
-     "pos": "D",
-     "starter": false
-    },
-    {
      "age": 35,
      "name": "Kalidou Koulibaly",
      "num": "3",
@@ -7022,13 +7015,6 @@
      "starter": true
     },
     {
-     "age": 22,
-     "name": "Lamine Camara",
-     "num": "8",
-     "pos": "M",
-     "starter": false
-    },
-    {
      "age": 24,
      "name": "Pape Matar Sarr",
      "num": "17",
@@ -7065,8 +7051,22 @@
     },
     {
      "age": 21,
+     "name": "Mamadou Sarr",
+     "num": "2",
+     "pos": "F",
+     "starter": false
+    },
+    {
+     "age": 21,
      "name": "Assane Diao",
      "num": "7",
+     "pos": "F",
+     "starter": false
+    },
+    {
+     "age": 24,
+     "name": "Lamine Camara",
+     "num": "8",
      "pos": "F",
      "starter": false
     },
