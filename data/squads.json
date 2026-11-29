@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T13:01:38.973975+00:00",
+ "fetched_at": "2026-11-29T13:02:08.156053+00:00",
  "teams": {
   "Algeria": {
    "as_of": "Algeria at Switzerland",
@@ -1702,7 +1702,7 @@
      "starter": false
     },
     {
-     "age": 30,
+     "age": 20,
      "name": "Daniel Muñoz",
      "num": "2",
      "pos": "D",
@@ -3551,7 +3551,7 @@
    "as_of": "Ghana at Colombia",
    "players": [
     {
-     "age": 29,
+     "age": 30,
      "name": "Lawrence Ati Zigi",
      "num": "1",
      "pos": "G",
@@ -5615,7 +5615,7 @@
      "starter": true
     },
     {
-     "age": 23,
+     "age": 24,
      "name": "Sander Tangvik",
      "num": "12",
      "pos": "G",
@@ -6337,7 +6337,7 @@
      "starter": false
     },
     {
-     "age": 29,
+     "age": 30,
      "name": "Gonçalo Guedes",
      "num": "19",
      "pos": "F",
